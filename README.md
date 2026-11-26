@@ -35,7 +35,7 @@ Only the address of the page you're on, and only when you click the bookmark or 
 
 ## About AnyProxy
 
-AnyProxy is a browser-based web proxy: the page opens in your tab, fetched through an AnyProxy server, so the site sees the proxy's IP address instead of yours. Free regions in Singapore, Frankfurt and Virginia; no account needed. It covers the tab you open through it, not your whole device, and is not a VPN. Monthly test results: [free web proxy test](https://anyproxy.site/free-web-proxy-test/).
+AnyProxy is a browser-based web proxy: the page opens in your tab, fetched through an AnyProxy server, so the site sees the proxy's IP address instead of yours. Free regions in Singapore, Frankfurt and Virginia; no account needed. It covers the tab you open through it, not your whole device, and is not a VPN. Monthly test results: [free web proxy test](https://anyproxy.site/free-web-proxy-test/). If a page won't open, check [status.anyproxy.site](https://status.anyproxy.site) for live region status, whether that site is currently working, and recent fixes, or report it there.
 
 Not affiliated with other projects named "anyproxy".
 
