@@ -26,7 +26,7 @@ javascript:(function(){window.open('https://anyproxy.site/?u='+encodeURIComponen
 ## Userscript
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
-2. Open [`open-with-anyproxy.user.js`](https://raw.githubusercontent.com/anyproxysite/open-with-anyproxy/main/open-with-anyproxy.user.js) and confirm the install.
+2. Install it from [Greasy Fork](https://greasyfork.org/en/scripts/607534-open-with-anyproxy), or open [`open-with-anyproxy.user.js`](https://raw.githubusercontent.com/anyproxysite/open-with-anyproxy/main/open-with-anyproxy.user.js) and confirm the install.
 3. On any page, choose **Open this page with AnyProxy** from the userscript menu, or press **Alt + Shift + P**.
 
 ## What it sends
